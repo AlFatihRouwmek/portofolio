@@ -1,0 +1,14 @@
+{
+  "name": "web-portfolio",
+  "version": "1.0.0",
+  "description": "Portofolio berbasis web dengan editor CMS bawaan dan dukungan deploy statis GitHub Pages.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "build": "node scripts/build-pages.js"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

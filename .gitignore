@@ -1,0 +1,10 @@
+# File autentikasi & sesi lokal (JANGAN di-commit ke GitHub)
+data/auth.json
+data/sessions.json
+data/.setup-token
+
+# Dependencies & OS files
+node_modules/
+.DS_Store
+Thumbs.db
+*.tmp

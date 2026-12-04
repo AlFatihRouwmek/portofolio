@@ -1,0 +1,226 @@
+{
+  "settings": {
+    "theme": "dark",
+    "accentColor": "#10b981",
+    "language": "id",
+    "siteTitle": "Fatih Rumi Adillahaq",
+    "sections": {
+      "about": true,
+      "projects": true,
+      "skills": true,
+      "experience": true,
+      "certificates": false,
+      "contact": true
+    }
+  },
+  "profile": {
+    "name": "Fatih Rumi Adillahaq",
+    "role": "Mahasiswa D4 Teknologi Game · UI/UX Designer & 2D Pixel Artist",
+    "tagline": "2D pixel artist dan UI/UX designer dengan minat pada pengembangan game, desain level, serta penulisan narasi.",
+    "bio": "Mahasiswa semester 5 D4 Teknologi Game di Politeknik Elektronika Negeri Surabaya (PENS), dengan latar belakang santri di Pondok Pesantren Modern Muhammadiyah Boarding School. Sempat menjabat sebagai anggota PR IPM MBS Putra Yogyakarta pada bidang Multimedia periode 2022–2023.",
+    "location": "Surabaya, Jawa Timur",
+    "availability": "Terbuka untuk Internship / Magang",
+    "available": true,
+    "avatarUrl": "/uploads/1796307750914-rsz__mg_1084-b0b1a44a.jpg",
+    "email": "boyalfatih1028@gmail.com",
+    "resumeUrl": "",
+    "highlights": [
+      {
+        "id": "hl-1",
+        "value": "Smst 5",
+        "label": "D4 Teknologi Game"
+      },
+      {
+        "id": "hl-2",
+        "value": "6",
+        "label": "Proyek Game & UI"
+      },
+      {
+        "id": "hl-3",
+        "value": "PENS",
+        "label": "Surabaya"
+      }
+    ]
+  },
+  "projects": [
+    {
+      "id": "proj-mx7mp2fb-37gc",
+      "title": "Warung Bu Inah",
+      "category": "Proyek Akademik",
+      "year": "2025–2026",
+      "featured": true,
+      "summary": "3D Horror Game low-poly bertemakan warung angkringan di sebuah desa.",
+      "description": "Warung Bu Inah adalah game horror 3D low-poly yang bertemakan warung angkringan di sebuah desa. Berperan sebagai Game Designer dalam mengembangkan cerita, latar tempat, dan desain level pada game tersebut.",
+      "imageUrl": "",
+      "tags": [
+        "3D Horror Game",
+        "Game Design",
+        "Desain Level",
+        "Narasi"
+      ],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "id": "proj-acad-unnamed",
+      "title": "Unnamed Project",
+      "category": "Proyek Akademik",
+      "year": "",
+      "featured": true,
+      "summary": "Multiplayer Game Prototype dengan komunikasi host-client dan sinkronisasi data pemain.",
+      "description": "Mengembangkan fitur multiplayer menggunakan Unity Netcode for GameObjects serta implementasi komunikasi host-client dan sinkronisasi data pemain.",
+      "imageUrl": "",
+      "tags": [
+        "Unity Engine",
+        "Unity Netcode for GameObjects",
+        "Multiplayer"
+      ],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "id": "proj-pers-tales",
+      "title": "Tales of Regions",
+      "category": "Proyek Pribadi",
+      "year": "",
+      "featured": false,
+      "summary": "Proyek pribadi dengan peran sebagai penulis naskah cerita.",
+      "description": "Berperan sebagai penulis naskah cerita dalam pengembangan proyek game Tales of Regions.",
+      "imageUrl": "",
+      "tags": [
+        "Penulisan Narasi",
+        "Storytelling"
+      ],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "id": "proj-pers-bunker",
+      "title": "Bunker Protocol",
+      "category": "Proyek Pribadi",
+      "year": "",
+      "featured": false,
+      "summary": "Proyek pribadi dengan peran sebagai UI/UX Artist.",
+      "description": "Berperan sebagai UI/UX Artist dalam perancangan antarmuka dan pengalaman pengguna pada Bunker Protocol.",
+      "imageUrl": "",
+      "tags": [
+        "UI/UX Artist",
+        "Game UI"
+      ],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "id": "proj-pers-rpm",
+      "title": "R.P.M. (Rhythms Per Minute)",
+      "category": "Proyek Pribadi",
+      "year": "",
+      "featured": false,
+      "summary": "Proyek pribadi dengan peran sebagai UI/UX Artist.",
+      "description": "Berperan sebagai UI/UX Artist dalam perancangan antarmuka dan pengalaman pengguna pada R.P.M. (Rhythms Per Minute).",
+      "imageUrl": "",
+      "tags": [
+        "UI/UX Artist",
+        "Game UI"
+      ],
+      "liveUrl": "",
+      "repoUrl": ""
+    },
+    {
+      "id": "proj-pers-trashed",
+      "title": "Trashed Out",
+      "category": "Proyek Pribadi",
+      "year": "",
+      "featured": false,
+      "summary": "Proyek pribadi dengan peran sebagai UI & Main Menu Artist.",
+      "description": "Berperan sebagai UI & Main Menu Artist dalam merancang antarmuka dan tampilan menu utama untuk game Trashed Out.",
+      "imageUrl": "",
+      "tags": [
+        "UI Artist",
+        "Main Menu"
+      ],
+      "liveUrl": "",
+      "repoUrl": ""
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "sg-game",
+      "title": "Pengembangan & Desain Game",
+      "items": [
+        "Unity Engine",
+        "Unity Netcode for GameObjects",
+        "Machinations.io",
+        "Desain Level",
+        "Penulisan Narasi",
+        "UI/UX Game",
+        "2D Pixel Art"
+      ]
+    },
+    {
+      "id": "sg-media",
+      "title": "Multimedia & Alat Multimedia",
+      "items": [
+        "Fotografi",
+        "Olah Gambar",
+        "Aseprite",
+        "Pixellab",
+        "Canva",
+        "Capcut"
+      ]
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-ipm",
+      "type": "work",
+      "period": "2022 — 2023",
+      "role": "Anggota Bidang Multimedia",
+      "organization": "PR IPM MBS Putra Yogyakarta",
+      "location": "Yogyakarta",
+      "description": "Menjabat sebagai anggota PR IPM MBS Putra Yogyakarta pada bidang Multimedia periode 2022–2023."
+    },
+    {
+      "id": "exp-wartel",
+      "type": "work",
+      "period": "Pengalaman",
+      "role": "Admin Warung Telekomunikasi",
+      "organization": "Warung Telekomunikasi",
+      "location": "",
+      "description": "Menjadi admin sebuah warung telekomunikasi."
+    },
+    {
+      "id": "exp-pens",
+      "type": "education",
+      "period": "2024 — Sekarang",
+      "role": "D4 Teknologi Game",
+      "organization": "Politeknik Elektronika Negeri Surabaya (PENS)",
+      "location": "Surabaya, Jawa Timur",
+      "description": "Mahasiswa semester 5 Program Studi D4 Teknologi Game."
+    },
+    {
+      "id": "exp-mbs",
+      "type": "education",
+      "period": "2021 — 2024",
+      "role": "SMA Muhammadiyah Boarding School Yogyakarta",
+      "organization": "Pondok Pesantren Modern Muhammadiyah Boarding School",
+      "location": "Yogyakarta",
+      "description": "Pendidikan tingkat SMA dengan latar belakang santri di Pondok Pesantren Modern Muhammadiyah Boarding School Yogyakarta."
+    }
+  ],
+  "certificates": [],
+  "socials": [
+    {
+      "id": "soc-itch",
+      "label": "itch.io",
+      "url": "https://itch.io/profile/alfatihrouwmek",
+      "icon": "itch"
+    },
+    {
+      "id": "soc-phone",
+      "label": "085648436106",
+      "url": "tel:085648436106",
+      "icon": "phone"
+    }
+  ]
+}

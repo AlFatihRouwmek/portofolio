@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="id" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portofolio Saya</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="navbar" id="navbar">
+    <div class="container navbar-inner">
+      <a href="#top" class="brand" id="nav-brand">
+        <span class="brand-dot"></span>
+        <span id="brand-text">Portofolio</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigasi Utama"></nav>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="btn-lang" title="Ganti Bahasa UI">ID</button>
+        <button type="button" class="icon-btn" id="btn-theme" title="Ganti Tema Gelap/Terang" aria-label="Ganti Tema"></button>
+        <button type="button" class="editor-toggle-btn" id="btn-owner-auth">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="owner-auth-label">Masuk</span>
+        </button>
+        <button type="button" class="icon-btn mobile-menu-btn" id="btn-mobile-menu" aria-label="Menu">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav hidden" id="mobile-nav"></div>
+  </header>
+
+  <!-- Editor Command Bar (Visible only when owner is logged in and Editor Mode is active) -->
+  <aside class="editor-bar hidden" id="editor-bar" aria-label="Bilah Alat Editor">
+    <div class="container editor-bar-inner">
+      <div class="editor-status">
+        <span class="status-badge" id="storage-badge">Server JSON</span>
+        <span class="status-badge" id="owner-user-badge">Pemilik</span>
+        <span class="save-indicator" id="save-indicator">Semua perubahan tersimpan</span>
+      </div>
+      <div class="editor-actions">
+        <button type="button" class="btn btn-sm btn-ghost" data-editor-action="edit-profile">Edit Profil</button>
+        <button type="button" class="btn btn-sm btn-primary" data-editor-action="add-project">+ Proyek</button>
+        <button type="button" class="btn btn-sm btn-ghost" data-editor-action="add-skill-group">+ Keahlian</button>
+        <button type="button" class="btn btn-sm btn-ghost" data-editor-action="add-experience">+ Pengalaman</button>
+        <button type="button" class="btn btn-sm btn-ghost" data-editor-action="open-settings">Tampilan &amp; Backup</button>
+        <button type="button" class="btn btn-sm btn-ghost" data-editor-action="open-account">Akun</button>
+        <button type="button" class="btn btn-sm btn-danger" data-editor-action="logout">Keluar</button>
+      </div>
+    </div>
+  </aside>
+
+  <!-- Main Portfolio Content -->
+  <main id="top">
+    <div id="portfolio-root"></div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner" id="footer-content"></div>
+  </footer>
+
+  <!-- Modal Backdrop & Container -->
+  <div class="modal-backdrop hidden" id="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-dialog" id="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modal-title" class="modal-title">Modal</h2>
+        <button type="button" class="icon-btn" id="modal-close" aria-label="Tutup">&times;</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

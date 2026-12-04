@@ -1,0 +1,141 @@
+{
+  "settings": {
+    "theme": "dark",
+    "accentColor": "#10b981",
+    "language": "id",
+    "siteTitle": "Portofolio Saya",
+    "sections": {
+      "about": true,
+      "projects": true,
+      "skills": true,
+      "experience": true,
+      "certificates": true,
+      "contact": true
+    }
+  },
+  "profile": {
+    "name": "Nama Anda",
+    "role": "Full-Stack Developer & UI/UX Designer",
+    "tagline": "Membangun produk digital yang cepat, elegan, dan berdampak nyata.",
+    "bio": "Halo! Saya seorang kreator digital yang senang mengubah ide kompleks menjadi aplikasi web yang intuitif. Aktifkan Mode Editor di pojok kanan atas untuk mengubah profil, proyek, keahlian, pengalaman, hingga tema warna kapan saja.",
+    "location": "Jakarta, Indonesia",
+    "availability": "Terbuka untuk kolaborasi & proyek baru",
+    "available": true,
+    "avatarUrl": "",
+    "email": "halo@contoh.dev",
+    "resumeUrl": "",
+    "highlights": [
+      { "id": "hl-1", "value": "3+", "label": "Tahun Pengalaman" },
+      { "id": "hl-2", "value": "15+", "label": "Proyek Selesai" },
+      { "id": "hl-3", "value": "10+", "label": "Teknologi Dikuasai" }
+    ]
+  },
+  "projects": [
+    {
+      "id": "proj-1",
+      "title": "Dashboard Analitik SaaS",
+      "category": "Web App",
+      "year": "2026",
+      "featured": true,
+      "summary": "Platform analitik real-time dengan visualisasi metrik bisnis, manajemen tim, dan ekspor laporan otomatis.",
+      "description": "Merancang dan membangun dashboard analitik modern yang membantu tim produk memantau metrik retensi, konversi, dan performa API secara real-time. Dilengkapi mode gelap/terang, filter dinamis, dan arsitektur komponen yang modular.",
+      "imageUrl": "",
+      "tags": ["TypeScript", "React", "Node.js", "PostgreSQL"],
+      "liveUrl": "https://example.com",
+      "repoUrl": "https://github.com"
+    },
+    {
+      "id": "proj-2",
+      "title": "Aplikasi Manajemen Tugas Kolaboratif",
+      "category": "Product Design",
+      "year": "2025",
+      "featured": true,
+      "summary": "Workspace kolaborasi tim dengan papan Kanban, pengingat tenggat waktu, dan sinkronisasi instan.",
+      "description": "Menciptakan pengalaman kerja jarak jauh yang ringan dan fokus. Mendukung drag-and-drop papan Kanban, komentar berulir, serta integrasi notifikasi.",
+      "imageUrl": "",
+      "tags": ["Next.js", "Tailwind CSS", "WebSocket", "Figma"],
+      "liveUrl": "https://example.com",
+      "repoUrl": "https://github.com"
+    },
+    {
+      "id": "proj-3",
+      "title": "CLI Generator Dokumentasi API",
+      "category": "Open Source",
+      "year": "2025",
+      "featured": false,
+      "summary": "Alat baris perintah untuk menghasilkan dokumentasi interaktif dari spesifikasi OpenAPI secara otomatis.",
+      "description": "Menyederhanakan workflow developer dengan mengubah file YAML/JSON OpenAPI menjadi situs dokumentasi statis yang cepat dan mudah dicari.",
+      "imageUrl": "",
+      "tags": ["Node.js", "CLI", "OpenAPI", "Markdown"],
+      "liveUrl": "",
+      "repoUrl": "https://github.com"
+    }
+  ],
+  "skillGroups": [
+    {
+      "id": "sg-1",
+      "title": "Frontend & UI",
+      "items": ["HTML & CSS Modern", "JavaScript / TypeScript", "React / Next.js", "Tailwind CSS", "Figma"]
+    },
+    {
+      "id": "sg-2",
+      "title": "Backend & Data",
+      "items": ["Node.js", "Python", "REST & GraphQL API", "PostgreSQL", "Docker"]
+    },
+    {
+      "id": "sg-3",
+      "title": "Alat & Workflow",
+      "items": ["Git & GitHub", "CI/CD", "Automated Testing", "Cloud Deployment"]
+    }
+  ],
+  "experience": [
+    {
+      "id": "exp-1",
+      "type": "work",
+      "period": "2024 — Sekarang",
+      "role": "Senior Frontend Engineer",
+      "organization": "Studio Digital Nusantara",
+      "location": "Jakarta (Hybrid)",
+      "description": "Memimpin pengembangan antarmuka web berskala besar, menyusun design system internal, dan meningkatkan performa Core Web Vitals hingga 40%."
+    },
+    {
+      "id": "exp-2",
+      "type": "work",
+      "period": "2022 — 2024",
+      "role": "Full-Stack Web Developer",
+      "organization": "Karya Teknologi Indonesia",
+      "location": "Bandung",
+      "description": "Mengembangkan aplikasi web end-to-end mulai dari perancangan database, API backend, hingga antarmuka pengguna responsif."
+    },
+    {
+      "id": "exp-3",
+      "type": "education",
+      "period": "2018 — 2022",
+      "role": "S1 Teknik Informatika",
+      "organization": "Universitas Teknologi",
+      "location": "Indonesia",
+      "description": "Fokus pada rekayasa perangkat lunak, interaksi manusia-komputer, dan sistem terdistribusi."
+    }
+  ],
+  "certificates": [
+    {
+      "id": "cert-1",
+      "title": "Google UX Design Professional Certificate",
+      "issuer": "Coursera / Google",
+      "year": "2025",
+      "url": ""
+    },
+    {
+      "id": "cert-2",
+      "title": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services",
+      "year": "2024",
+      "url": ""
+    }
+  ],
+  "socials": [
+    { "id": "soc-1", "label": "GitHub", "url": "https://github.com", "icon": "github" },
+    { "id": "soc-2", "label": "LinkedIn", "url": "https://linkedin.com", "icon": "linkedin" },
+    { "id": "soc-3", "label": "Instagram", "url": "https://instagram.com", "icon": "instagram" }
+  ]
+}
