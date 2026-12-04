@@ -48,99 +48,98 @@
       "title": "Warung Bu Inah",
       "category": "Proyek Akademik",
       "year": "2025–2026",
-      "featured": true,
       "summary": "3D Horror Game low-poly bertemakan warung angkringan di sebuah desa.",
       "description": "Warung Bu Inah adalah game horror 3D low-poly yang bertemakan warung angkringan di sebuah desa. Berperan sebagai Game Designer dalam mengembangkan cerita, latar tempat, dan desain level pada game tersebut.",
-      "imageUrl": "",
       "tags": [
         "3D Horror Game",
         "Game Design",
         "Desain Level",
         "Narasi"
       ],
-      "liveUrl": "",
-      "repoUrl": ""
+      "liveUrl": "https://alergi-manggis.itch.io/warung-bu",
+      "repoUrl": "",
+      "imageUrl": "uploads/1796345146385-Screenshot-2026-12-04-074502-91c155df.png",
+      "featured": true
     },
     {
       "id": "proj-acad-unnamed",
       "title": "Unnamed Project",
       "category": "Proyek Akademik",
       "year": "",
-      "featured": true,
       "summary": "Multiplayer Game Prototype dengan komunikasi host-client dan sinkronisasi data pemain.",
       "description": "Mengembangkan fitur multiplayer menggunakan Unity Netcode for GameObjects serta implementasi komunikasi host-client dan sinkronisasi data pemain.",
-      "imageUrl": "",
       "tags": [
         "Unity Engine",
         "Unity Netcode for GameObjects",
         "Multiplayer"
       ],
       "liveUrl": "",
-      "repoUrl": ""
+      "repoUrl": "https://github.com/AlFatihRouwmek/Proyek_PBJ_PakFalah",
+      "imageUrl": "uploads/1796345581394-Screenshot-2026-12-04-075245-8d86d1da.png",
+      "featured": false
     },
     {
       "id": "proj-pers-tales",
       "title": "Tales of Regions",
       "category": "Proyek Pribadi",
       "year": "",
-      "featured": false,
       "summary": "Proyek pribadi dengan peran sebagai penulis naskah cerita.",
-      "description": "Berperan sebagai penulis naskah cerita dalam pengembangan proyek game Tales of Regions.",
-      "imageUrl": "",
+      "description": "Berperan sebagai penulis naskah cerita dalam pengembangan proyek game Tales of Regions. Silahkan hubungi saya untuk informasi lebih lanjut.",
       "tags": [
         "Penulisan Narasi",
         "Storytelling"
       ],
       "liveUrl": "",
-      "repoUrl": ""
+      "repoUrl": "",
+      "imageUrl": "",
+      "featured": false
     },
     {
       "id": "proj-pers-bunker",
       "title": "Bunker Protocol",
       "category": "Proyek Pribadi",
       "year": "",
-      "featured": false,
       "summary": "Proyek pribadi dengan peran sebagai UI/UX Artist.",
       "description": "Berperan sebagai UI/UX Artist dalam perancangan antarmuka dan pengalaman pengguna pada Bunker Protocol.",
-      "imageUrl": "",
       "tags": [
         "UI/UX Artist",
         "Game UI"
       ],
-      "liveUrl": "",
-      "repoUrl": ""
+      "liveUrl": "https://billz89.itch.io/bunker-protocol",
+      "repoUrl": "",
+      "imageUrl": "uploads/1796345675971-oP_JIl-c089195f.png",
+      "featured": true
     },
     {
       "id": "proj-pers-rpm",
       "title": "R.P.M. (Rhythms Per Minute)",
       "category": "Proyek Pribadi",
       "year": "",
-      "featured": false,
       "summary": "Proyek pribadi dengan peran sebagai UI/UX Artist.",
       "description": "Berperan sebagai UI/UX Artist dalam perancangan antarmuka dan pengalaman pengguna pada R.P.M. (Rhythms Per Minute).",
-      "imageUrl": "",
       "tags": [
         "UI/UX Artist",
         "Game UI"
       ],
-      "liveUrl": "",
-      "repoUrl": ""
+      "liveUrl": "https://elcodante.itch.io/rpm-rhythms-per-minute",
+      "repoUrl": "",
+      "imageUrl": "uploads/1796345851447-9sDBwx-3d02f6d5.png",
+      "featured": false
     },
     {
       "id": "proj-pers-trashed",
       "title": "Trashed Out",
       "category": "Proyek Pribadi",
       "year": "",
-      "featured": false,
       "summary": "Proyek pribadi dengan peran sebagai UI & Main Menu Artist.",
       "description": "Berperan sebagai UI & Main Menu Artist dalam merancang antarmuka dan tampilan menu utama untuk game Trashed Out.",
-      "imageUrl": "",
       "tags": [
-        "UI Artist",
-        "Main Menu"
+        "UI & Main Menu artist"
       ],
-      "liveUrl": "",
-      "repoUrl": ""
+      "liveUrl": "https://bakbakk21.itch.io/team-id-28-trashed-out",
+      "repoUrl": "",
+      "imageUrl": "uploads/1796346009556-trashed-out-ae4814b7.jpg",
+      "featured": false
     }
   ],
   "skillGroups": [
@@ -221,6 +220,12 @@
       "label": "085648436106",
       "url": "tel:085648436106",
       "icon": "phone"
+    },
+    {
+      "id": "soc-mx8a460q-ou83",
+      "label": "GitHub",
+      "url": "https://github.com/AlFatihRouwmek",
+      "icon": "github"
     }
   ]
 }
